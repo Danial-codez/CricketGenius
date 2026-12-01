@@ -1,0 +1,52 @@
+[
+    {
+        "id": "R1",
+        "description": "High required run rate with few overs remaining",
+        "conditions": {
+            "overs_remaining_max": 5,
+            "required_run_rate_min": 10
+        },
+        "recommendation": "Play aggressively in the remaining overs.",
+        "explanation": "The required run rate is high and only a few overs remain."
+    },
+    {
+        "id": "R2",
+        "description": "Very few wickets remaining",
+        "conditions": {
+            "wickets_remaining_max": 3
+        },
+        "recommendation": "Protect the remaining wickets.",
+        "explanation": "Few wickets remain, so avoid unnecessary risky shots."
+    },
+    {
+        "id": "R3",
+        "description": "Manageable required run rate",
+        "conditions": {
+            "required_run_rate_max": 6,
+            "overs_remaining_min": 10
+        },
+        "recommendation": "Build the innings steadily.",
+        "explanation": "The required run rate is manageable and sufficient overs remain."
+    },
+    {
+        "id": "R4",
+        "description": "Many wickets available near the end",
+        "conditions": {
+            "wickets_remaining_min": 7,
+            "overs_remaining_max": 10
+        },
+        "recommendation": "Consider increasing the scoring rate.",
+        "explanation": "Several wickets are available and the innings is approaching its final overs."
+    },
+    {
+        "description": "Moderate run rate with many wickets",
+        "conditions": {
+            "required_run_rate_max": 8,
+            "required_run_rate_min": 3.5,
+            "wickets_remaining_min": 6
+        },
+        "recommendation": "Maintain steady scoring and rotate strike.",
+        "explanation": "A moderate run rate and several wickets provide an opportunity to build the innings.",
+        "id": "R5"
+    }
+]

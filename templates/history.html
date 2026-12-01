@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Match History | CricketGenius</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 CricketGenius</h1>
+    <p>Match Analysis History</p>
+</header>
+
+<main class="match-analysis">
+
+    <h2>Previous Match Analyses</h2>
+
+    <p>Review your previously analyzed match situations.</p>
+
+    <div id="historyResults">
+        Loading match history...
+    </div>
+
+    <p><a href="/">← Back to Dashboard</a></p>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/history.js') }}"></script>
+
+</body>
+</html>

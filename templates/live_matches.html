@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Matches | CricketGenius</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>CricketGenius</h1>
+        <p>Live Cricket Matches</p>
+    </header>
+
+    <main class="container">
+        <section class="match-analysis">
+            <h2>Live Matches</h2>
+
+            <p>
+                <strong>Demo Mode:</strong>
+                These are sample scores for demonstration, not real-time match data.
+            </p>
+
+            <div id="liveMatches">
+                Loading matches...
+            </div>
+
+            <br>
+            <a href="/">Back to Dashboard</a>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/live_matches.js') }}"></script>
+</body>
+</html>

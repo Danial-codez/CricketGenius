@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Knowledge Base Editor | CricketGenius</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 CricketGenius</h1>
+    <p>Knowledge Base Management</p>
+</header>
+
+<main class="match-analysis">
+
+    <h2>Knowledge Base Editor</h2>
+
+    <p>View, add, update and delete cricket strategy rules.</p>
+
+    <section>
+
+        <h3>Existing Rules</h3>
+
+        <div id="rulesList">
+            Loading rules...
+        </div>
+
+    </section>
+
+    <hr>
+
+    <section>
+
+        <h3 id="formHeading">Add New Rule</h3>
+
+        <form id="ruleForm">
+
+            <div class="form-group">
+
+                <label for="description">Rule Description</label>
+
+                <input type="text" id="description" required>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="recommendation">Recommendation</label>
+
+                <textarea id="recommendation" required></textarea>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="explanation">Explanation</label>
+
+                <textarea id="explanation" required></textarea>
+
+            </div>
+
+            <h3>Rule Conditions</h3>
+
+            <p>Enter at least one condition. Leave unused conditions blank.</p>
+
+            <div class="form-group">
+
+                <label for="overs_remaining_max">
+                    Maximum Overs Remaining
+                </label>
+
+                <input type="number" id="overs_remaining_max"
+                       min="0" step="0.1">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="overs_remaining_min">
+                    Minimum Overs Remaining
+                </label>
+
+                <input type="number" id="overs_remaining_min"
+                       min="0" step="0.1">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="required_run_rate_max">
+                    Maximum Required Run Rate
+                </label>
+
+                <input type="number" id="required_run_rate_max"
+                       min="0" step="0.1">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="required_run_rate_min">
+                    Minimum Required Run Rate
+                </label>
+
+                <input type="number" id="required_run_rate_min"
+                       min="0" step="0.1">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="wickets_remaining_max">
+                    Maximum Wickets Remaining
+                </label>
+
+                <input type="number" id="wickets_remaining_max"
+                       min="0" max="10">
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="wickets_remaining_min">
+                    Minimum Wickets Remaining
+                </label>
+
+                <input type="number" id="wickets_remaining_min"
+                       min="0" max="10">
+
+            </div>
+
+            <button type="submit" id="saveRuleButton">
+                Add Rule
+            </button>
+
+            <button type="button" id="cancelEditButton"
+                    style="display:none;">
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <div id="ruleMessage"></div>
+
+    </section>
+
+    <p><a href="/">← Back to Dashboard</a></p>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/knowledge_base.js') }}"></script>
+
+</body>
+</html>

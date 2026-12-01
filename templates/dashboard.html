@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CricketGenius | Cricket Expert System</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>🏏 CricketGenius</h1>
+      <p>Your Intelligent Cricket Expert System</p>
+    </header>
+
+    <nav>
+      <a href="/">Dashboard</a>
+      <a href="/#matchForm">Match Strategy</a>
+      <a href="/player-analysis">Player Analysis</a>
+      <a href="/cricket-rules">Cricket Rules</a>
+      <a href="/live-matches">Live Matches</a>
+      <a href="/knowledge-base">Knowledge Base</a>
+      <a href="/history">Match History</a>
+    </nav>
+
+    <main>
+      <section class="welcome">
+        <h2>Welcome to CricketGenius!</h2>
+
+        <p>
+          Get intelligent cricket insights and expert recommendations powered by
+          a rule-based expert system.
+        </p>
+      </section>
+
+      <section class="match-analysis">
+        <h2>🏏 Match Strategy Analyzer</h2>
+
+        <p>
+          Enter the current match situation to receive expert recommendations.
+        </p>
+
+        <form id="matchForm">
+          <div class="form-group">
+            <label for="overs_remaining">Overs Remaining</label>
+            <input
+              type="number"
+              id="overs_remaining"
+              min="0"
+              max="50"
+              step="0.1"
+              placeholder="Example: 5"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="required_run_rate">Required Run Rate</label>
+            <input
+              type="number"
+              id="required_run_rate"
+              min="0"
+              step="0.01"
+              placeholder="Example: 10.5"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="wickets_remaining">Wickets Remaining</label>
+            <input
+              type="number"
+              id="wickets_remaining"
+              min="0"
+              max="10"
+              step="1"
+              placeholder="Example: 4"
+              required
+            />
+          </div>
+
+          <button type="submit">Analyze Match</button>
+        </form>
+
+        <div id="analysisResults"></div>
+      </section>
+
+      <section class="modules">
+        <div class="module-card">
+          <h3>🏏 Match Strategy</h3>
+          <p>Analyze match conditions and receive strategic advice.</p>
+          <button>Explore Module</button>
+        </div>
+
+        <div class="module-card">
+          <h3>👤 Player Analysis</h3>
+          <p>Evaluate batting and bowling performance.</p>
+          <button>Explore Module</button>
+        </div>
+
+        <div class="module-card">
+          <h3>📖 Cricket Rules</h3>
+          <p>Explore cricket laws and playing conditions.</p>
+          <button>Explore Module</button>
+        </div>
+
+        <div class="module-card">
+          <h3>📡 Live Matches</h3>
+          <p>Access available live cricket match information.</p>
+          <button>Explore Module</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>CricketGenius © 2026 | Rule-Based Expert System</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>

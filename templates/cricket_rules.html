@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cricket Rules | CricketGenius</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 CricketGenius</h1>
+    <p>Cricket Rules Expert</p>
+</header>
+
+<main class="match-analysis">
+
+    <h2>Cricket Rules Explorer</h2>
+
+    <p>Search a cricket rule to understand how it works.</p>
+
+    <form id="rulesForm">
+
+        <div class="form-group">
+
+            <label for="ruleTopic">Select a Cricket Rule</label>
+
+            <select id="ruleTopic" required>
+
+                <option value="">Choose a rule</option>
+                <option value="lbw">LBW</option>
+                <option value="no_ball">No Ball</option>
+                <option value="wide">Wide Ball</option>
+                <option value="run_out">Run Out</option>
+                <option value="bowled">Bowled</option>
+
+            </select>
+
+        </div>
+
+        <button type="submit">Search Rule</button>
+
+    </form>
+
+    <div id="ruleResults"></div>
+
+    <p><a href="/">← Back to Dashboard</a></p>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/rules.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6f4;
+    color: #1d2b24;
+}
+
+header {
+    background: #123d2a;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #205b3d;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8e6c7;
+}
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.welcome {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.welcome h2 {
+    color: #205b3d;
+    margin-bottom: 12px;
+}
+
+.modules {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.module-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.module-card h3 {
+    color: #205b3d;
+    margin-bottom: 12px;
+}
+
+.module-card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #205b3d;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #123d2a;
+}
+
+footer {
+    background: #123d2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 650px) {
+    .modules {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+/* Match Analysis Section */
+
+.match-analysis {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.match-analysis h2 {
+    color: #205b3d;
+    margin-bottom: 12px;
+}
+
+.match-analysis > p {
+    margin-bottom: 25px;
+}
+
+#matchForm {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: end;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#matchForm button {
+    grid-column: 1 / -1;
+    width: fit-content;
+}
+
+#analysisResults {
+    margin-top: 25px;
+    line-height: 1.7;
+}
+
+.result-card {
+    background: #f3f6f4;
+    border-left: 4px solid #205b3d;
+    padding: 18px;
+    margin-top: 12px;
+    border-radius: 6px;
+}
+
+@media (max-width: 650px) {
+    #matchForm {
+        grid-template-columns: 1fr;
+    }
+}
